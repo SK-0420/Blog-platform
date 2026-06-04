@@ -1,0 +1,118 @@
+{
+  "users": [
+    {
+      "id": "u-admin",
+      "name": "Santhosh Kumaran",
+      "email": "santhosh@blogsphere.com",
+      "passwordHash": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=150",
+      "role": "admin",
+      "bio": "Founder of BlogSphere. Technical writer, product builder, and open source enthusiast.",
+      "createdAt": "2026-05-01T12:00:00Z"
+    },
+    {
+      "id": "u-jane",
+      "name": "Jane Miller",
+      "email": "jane@blogsphere.com",
+      "passwordHash": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150",
+      "role": "user",
+      "bio": "UX Researcher and product designer. Writing about user-centered software products.",
+      "createdAt": "2026-05-15T09:30:00Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "p-1",
+      "title": "The Future of Web Development: CSS, React 19, and Vite 6",
+      "description": "An in-depth look at the shifting landscapes of modern front-end architectures, component compilers, and styling engines.",
+      "content": "### Introduction to the New Era of the Web\n\nWeb development has seen an unprecedented speed of evolution over the last year. With core specifications stabilizing and bundle architectures reaching new bounds of speed, developers are now equipped with tools that make production deploys smoother, faster, and more robust.\n\nIn this article, we'll dive deep into three main pillars: React 19's focus on compilation and native scheduling, Vite 6's optimized bundling pipeline, and the incredible performance leaps in styling modern interfaces.\n\n### React 19 and the Compiler Paradigm\n\nFor years, React development required manual optimization using `useMemo` and `useCallback`. This overhead is finally fading into the past. By introducing automatic memoization, React 19 ensures that state updates only re-render components that genuinely depend on that slice of state. This transition reduces boilerplates and elevates component performance by default.\n\n```tsx\n// No more manual memoization!\nexport function UserProfile({ id }) {\n  const userData = fetchData(id);\n  return (\n    <div className=\"profile-card\">\n      <h2>{userData.name}</h2>\n      <p>{userData.bio}</p>\n    </div>\n  );\n}\n```\n\n### The Supercharged Velocity of Vite 6\n\nVite 6 enhances hot-module swap pipelines and makes dependency analysis extremely rapid. By leveraging fine-grained cache mechanisms, cold-start compilation takes less than 100 milliseconds for medium-sized codebases, while and build sizes remain lean.\n\n### Styling Redefined with Utility-First CSS\n\nTailwind CSS v4 introduces a revamped build process that processes CSS variables and theme configurations in a fraction of the time. The framework no longer relies on complex Node.js preprocessing, instead moving straight to a native pipeline that compiles variables directly at the compiler level.\n\n### Summary\n\nThe web is becoming simpler yet significantly more powerful. Embracing these updates allows startups and independent authors to ship premium visual experiences without compromising on speed or scalability. What's your favorite new feature?",
+      "featuredImage": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800",
+      "category": "Tech",
+      "tags": ["React", "Vite", "Tailwind", "CSS"],
+      "authorId": "u-admin",
+      "authorName": "Santhosh Kumaran",
+      "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=150",
+      "likes": ["u-jane"],
+      "likesCount": 1,
+      "commentsCount": 2,
+      "status": "published",
+      "readingTime": "5 min read",
+      "createdAt": "2026-06-01T10:15:00Z"
+    },
+    {
+      "id": "p-2",
+      "title": "Designing for Delight: UX Secrets for Solo SaaS Founders",
+      "description": "How to create a high-converting, polished SaaS user interface without having a dedicated design team.",
+      "content": "### Designing with Intent\n\nMany solo founders believe they need high-end design specialists or massive assets to launch products. In reality, modern users prioritize visual clearness, proper contrast, logical layouts, and responsive feedback over flashy graphics.\n\nLet's break down the core UX decisions that can transform any simple app into a premium, reassuring product.\n\n### Rule 1: Whitespace is Your Best Friend\n\nDo not clutter the page with information. Give elements breathing room. When in doubt, double your padding. Generous screen margins build an atmosphere of luxury and authority. Look at platforms like Apple or Linear—their products stand out primarily because they value negative space.\n\n### Rule 2: Establishing a Strict Visual Hierarchy\n\nChoose **one** accent color for your primary actions and stick to it. Everything else should be styled in subtle shades of gray or dark slate. This creates a clear visual path for the user to follow, drastically improving conversion and readability.\n\n- Primary CTA: Dynamic Purple Accent\n- Secondary elements: Muted gray\n- Body Copy: Dark slate text for maximum legibility\n\n### Summary\n\nDesign is not about making things pretty; it's about making them clear. Keep your layout clean, respect empty space, and establish strong typography rules.",
+      "featuredImage": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=800",
+      "category": "Design",
+      "tags": ["UX", "SaaS", "Typography", "Colors"],
+      "authorId": "u-jane",
+      "authorName": "Jane Miller",
+      "authorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150",
+      "likes": ["u-admin"],
+      "likesCount": 1,
+      "commentsCount": 1,
+      "status": "published",
+      "readingTime": "4 min read",
+      "createdAt": "2026-06-02T14:22:00Z"
+    },
+    {
+      "id": "p-3",
+      "title": "How to Build a Sustainable Writing Habit from Scratch",
+      "description": "A practical framework for writing consistently, overcoming writer's block, and building an engaged online audience.",
+      "content": "### Why Writing is the Ultimate Lever\n\nEvery professional can benefit from putting their thoughts online. Clear writing indicates clear thinking. It serves as an asynchronous resume, introducing you to founders, partners, and like-minded colleagues before you ever speak of standard bios.\n\nBut how do you find the time to write regularly amidst meetings, client tasks, and code deploys?\n\n### 1. Separate Ideation from Drafting\n\nNever sit down in front of a blank cursor trying to think of what to write. Maintain an active board of topics to explore. When it is time to write, select an idea from your board and focus solely on drafting without turning back to edit.\n\n### 2. Time-blocking Over Length Goals\n\nSet aside 30 minutes every morning. Do not measure success by word count, but by consecutive days showing up. Soon, the habit forms naturally, and the words flow smoothly.\n\n### 3. Share Your Raw Journey\n\nYou do not need to be an expert to write valuable content. Documentation of mistakes and learnings is often more helpful than theoretical step-by-step guides from seasoned veterans.",
+      "featuredImage": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&q=80&w=800",
+      "category": "Writing",
+      "tags": ["Writing", "Habits", "Audience", "Productivity"],
+      "authorId": "u-admin",
+      "authorName": "Santhosh Kumaran",
+      "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=150",
+      "likes": [],
+      "likesCount": 0,
+      "commentsCount": 1,
+      "status": "published",
+      "readingTime": "3 min read",
+      "createdAt": "2026-06-03T08:00:00Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "c-1",
+      "postId": "p-1",
+      "authorId": "u-jane",
+      "authorName": "Jane Miller",
+      "authorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150",
+      "content": "This is a great writeup! I am especially excited about Tailwind CSS v4's direct compilation. It is going to save us so much build time on our SaaS app.",
+      "createdAt": "2026-06-01T12:30:00Z"
+    },
+    {
+      "id": "c-2",
+      "postId": "p-1",
+      "authorId": "u-admin",
+      "authorName": "Santhosh Kumaran",
+      "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=150",
+      "content": "Thanks Jane! Yes, Tailwind CSS v4's Native Rust compiler engine is remarkably snappy. Let me know what you build with it!",
+      "createdAt": "2026-06-01T13:45:00Z"
+    },
+    {
+      "id": "c-3",
+      "postId": "p-2",
+      "authorId": "u-admin",
+      "authorName": "Santhosh Kumaran",
+      "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=150",
+      "content": "Spot on. Whitespace is severely underrated. Putting 1.5x or 2x the standard padding completely makes a UI look more premium and clean.",
+      "createdAt": "2026-06-02T16:10:00Z"
+    },
+    {
+      "id": "c-4",
+      "postId": "p-3",
+      "authorId": "u-jane",
+      "authorName": "Jane Miller",
+      "authorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150",
+      "content": "Separating ideation from drafting saved my writing ritual. Otherwise, I would spend half an hour editing lines instead of letting ideas flow.",
+      "createdAt": "2026-06-03T09:40:00Z"
+    }
+  ]
+}
